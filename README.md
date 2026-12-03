@@ -19,7 +19,7 @@
 
 - **Lab 3 Assignment**
   - Academic project completed as part of my CSE coursework.
-  - [View Project](https://github.com/raohiya13-arch/lab-3-assignment-)
+  - [View Project] https://github.com/raohiya13-arch/cse103-lab-LAB3 
 
 ## Currently Working On
 
