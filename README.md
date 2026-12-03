@@ -29,5 +29,5 @@
 
 ## Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL here]
-- Email: [Add your college email here]
+- LinkedIn:(https://www.linkedin.com/in/hiya-rao-b81aba397/)
+- Email: 2601730228@krmu.edu.in
