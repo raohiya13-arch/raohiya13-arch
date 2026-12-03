@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**raohiya13-arch/raohiya13-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I am Hiya Rao!
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- B.Tech CSE (AI & ML) Student at K.R. Mangalam University, Sohna, Gurugram (Batch 2026–30).
+- Currently learning: Python, Linux shell scripting, and Git/GitHub workflows.
+- Interested in: Artificial Intelligence, Machine Learning, and Software Development.
+
+## Technical Skills
+
+| Category | Technologies |
+|------------|------------------------------|
+| Languages | Python (Beginner), Bash (Beginner) |
+| Tools | Git, GitHub, VS Code, Linux Terminal |
+| Concepts | File Systems, Markdown, Basic Programming |
+
+## Featured Projects
+
+- **Lab 3 Assignment**
+  - Academic project completed as part of my CSE coursework.
+  - [View Project](https://github.com/raohiya13-arch/lab-3-assignment-)
+
+## Currently Working On
+
+- Semester 1 lab assignments and projects.
+- Improving my Python programming and problem-solving skills.
+- Learning Linux and Git/GitHub.
+
+## Connect With Me
+
+- LinkedIn: [Add your LinkedIn URL here]
+- Email: [Add your college email here]
